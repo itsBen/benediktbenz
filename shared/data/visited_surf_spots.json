@@ -1,5 +1,5 @@
 {
-  "count": 19,
+  "count": 22,
   "includeVisitCount": true,
   "spots": [
     {
@@ -58,14 +58,32 @@
     },
     {
       "name": "Spot 28.720, -13.990",
-      "latitude": 28.724076664075255,
-      "longitude": -13.988352594897151,
-      "visitCount": 4
+      "latitude": 28.72440272010863,
+      "longitude": -13.987632924690843,
+      "visitCount": 6
+    },
+    {
+      "name": "Spot 28.740, -13.920",
+      "latitude": 28.743747314438224,
+      "longitude": -13.917131815105677,
+      "visitCount": 3
+    },
+    {
+      "name": "Spot 28.740, -13.930",
+      "latitude": 28.74360976740718,
+      "longitude": -13.933742316439748,
+      "visitCount": 3
     },
     {
       "name": "Spot 28.750, -13.920",
-      "latitude": 28.74643270857632,
-      "longitude": -13.917237175628543,
+      "latitude": 28.746387446299195,
+      "longitude": -13.917325185611844,
+      "visitCount": 3
+    },
+    {
+      "name": "Spot 28.750, -13.930",
+      "latitude": 28.745818817988038,
+      "longitude": -13.934709252789617,
       "visitCount": 1
     },
     {
@@ -94,9 +112,9 @@
     },
     {
       "name": "Spot 5.940, 80.570",
-      "latitude": 5.939200837165117,
-      "longitude": 80.56876301765442,
-      "visitCount": 92
+      "latitude": 5.93950442969799,
+      "longitude": 80.56732820346951,
+      "visitCount": 97
     },
     {
       "name": "Spot 5.960, 80.690",
@@ -117,5 +135,5 @@
       "visitCount": 2
     }
   ],
-  "timestampUtcExtractedAt": "2026-11-01T11:32:17.719027+00:00"
+  "timestampUtcExtractedAt": "2026-12-01T23:16:23.832808+00:00"
 }
