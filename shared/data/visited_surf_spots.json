@@ -112,9 +112,9 @@
     },
     {
       "name": "Spot 5.940, 80.570",
-      "latitude": 5.93950442969799,
-      "longitude": 80.56732820346951,
-      "visitCount": 97
+      "latitude": 5.939405104145408,
+      "longitude": 80.56770807132125,
+      "visitCount": 98
     },
     {
       "name": "Spot 5.960, 80.690",
@@ -135,5 +135,5 @@
       "visitCount": 2
     }
   ],
-  "timestampUtcExtractedAt": "2026-12-01T23:16:23.832808+00:00"
+  "timestampUtcExtractedAt": "2027-01-01T13:16:26.018828+00:00"
 }
